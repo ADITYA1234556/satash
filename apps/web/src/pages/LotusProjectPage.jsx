@@ -16,10 +16,10 @@ const LotusProjectPage = () => {
   return (
     <>
       <Helmet>
-        <title>Lotus Project - Satash Community Care</title>
+        <title>95 Lotus Project - Satash Community Care</title>
         <meta
           name="description"
-          content="The Lotus Project is a specialist supported living home that combines independence, wellbeing and community participation for adults with learning disabilities."
+          content="95 Lotus Project is a specialist supported living home that combines independence, wellbeing and community participation for adults with learning disabilities."
         />
       </Helmet>
 
@@ -30,7 +30,7 @@ const LotusProjectPage = () => {
               <ArrowLeft className="w-5 h-5" />
               Back to all projects
             </Link>
-            <h1 className="text-5xl md:text-6xl font-bold mb-4">Lotus Project</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">95 Lotus Project</h1>
             <p className="text-xl text-satash-blue-100">A specialist supported living service designed to strengthen independence and community connection.</p>
           </div>
         </section>
@@ -44,7 +44,7 @@ const LotusProjectPage = () => {
             >
               <img
                 src="https://plus.unsplash.com/premium_photo-1733317297744-23736fcc1995?auto=format&fit=crop&w=800&q=80"
-                alt="Lotus Project supported living home"
+                alt="95 Lotus Project supported living home"
                 className="rounded-[2rem] w-full h-[500px] object-cover shadow-soft border border-slate-200"
               />
             </motion.div>
@@ -56,9 +56,9 @@ const LotusProjectPage = () => {
               className="space-y-6"
             >
               <div>
-                <h2 className="text-3xl font-bold text-satash-blue-900 mb-3">About the Lotus Project</h2>
+                <h2 className="text-3xl font-bold text-satash-blue-900 mb-3">About 95 Lotus Project</h2>
                 <p className="text-slate-600 leading-relaxed">
-                  The Lotus Project supports adults with learning disabilities in a calm, structured environment. The service emphasises personal choice, positive routines and meaningful community engagement.
+                  95 Lotus Project supports adults with learning disabilities in a calm, structured environment. The service emphasises personal choice, positive routines and meaningful community engagement.
                 </p>
               </div>
 
@@ -77,7 +77,7 @@ const LotusProjectPage = () => {
                   to="/contact"
                   className="inline-flex items-center justify-center rounded-full bg-satash-green-400 px-8 py-4 text-base font-semibold text-satash-blue-900 shadow-soft hover:bg-satash-green-300 transition-colors"
                 >
-                  Enquire about the Lotus Project
+                  Enquire about 95 Lotus Project
                 </Link>
               </div>
             </motion.div>

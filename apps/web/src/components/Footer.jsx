@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Heart } from 'lucide-react';
 import Logo from './Logo';
+import { CONTACT_INFO } from '@/config/site.config.js';
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   return <footer className="bg-gradient-to-br from-satash-blue-700 to-satash-blue-900 text-white">
@@ -64,8 +65,8 @@ RM15 6DJ</span>
               </li>
               <li className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-satash-green-400 flex-shrink-0" aria-hidden="true" />
-                <a href="tel:+442012345678" className="text-satash-blue-100 hover:text-white transition-colors">
-                  +44 08000257606
+                <a href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`} className="text-satash-blue-100 hover:text-white transition-colors">
+                  {CONTACT_INFO.phone}
                 </a>
               </li>
               <li className="flex items-center space-x-3">

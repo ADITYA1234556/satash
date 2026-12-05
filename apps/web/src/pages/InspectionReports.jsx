@@ -3,6 +3,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { motion } from 'framer-motion';
 import { FileText } from 'lucide-react';
+import { CQC_LINKS, OFSTED_LINKS } from '@/config/site.config.js';
 
 const InspectionReportsPage = () => {
   const fadeIn = {
@@ -14,40 +15,53 @@ const InspectionReportsPage = () => {
 
   const projectReports = [
     {
+      id: 'home-care',
+      title: 'Domiciliary Care',
+      summary: 'A purpose-designed home-based service with a focus on independent daily living skills.',
+      detail: 'Domiciliary Care is noted for its supportive environment and clear plans around choice, dignity and personal development.',
+      links: [
+        { label: 'Read the latest CQC inspection report', href: CQC_LINKS.domiciliaryCare.latestReport },
+        { label: 'View on the CQC website', href: CQC_LINKS.domiciliaryCare.location },
+      ],
+    },
+    {
       id: 'orchid-project',
-      title: 'Orchid Project',
+      title: '51 Orchid Project',
       summary: 'A vibrant supported living service delivering person-centred care and strong community engagement.',
       detail: 'The report highlights excellent staff consistency, meaningful activity planning, and strong safeguarding practice at Orchid Project.',
+      links: [
+        { label: 'View on the CQC website', href: CQC_LINKS.orchid51.location },
+      ],
     },
     {
       id: 'jasmine-bungalow',
-      title: 'Jasmine Bungalow',
+      title: '53 Jasmine Bungalow',
       summary: 'A residential home praised for personalised independence plans and responsive support.',
       detail: 'Inspectors noted clear communication with families, strong risk management, and consistent progress reviews at Jasmine Bungalow.',
+      links: [
+        { label: 'Read the latest Ofsted inspection report', href: OFSTED_LINKS.jasmine53.latestReport },
+      ],
+    },
+    {
+      id: 'mollands-lane-109-111',
+      title: '109-111 Mollands Lane',
+      summary: 'Two neighbouring supported living homes focused on independence, choice and community participation.',
+      detail: 'Our 109-111 Mollands Lane service is registered with the Care Quality Commission. View the full regulator profile and latest inspection information on the CQC website.',
+      links: [
+        { label: 'View on the CQC website', href: CQC_LINKS.mollandsLane109111.location },
+      ],
     },
     {
       id: 'lotus-project',
-      title: 'Lotus Project',
+      title: '95 Lotus Project',
       summary: 'An empowering community service with a positive, strengths-based approach.',
       detail: 'The report describes Lotus Project as an environment where people feel valued, supported and able to contribute to local activities.',
     },
     {
       id: 'rose-project',
-      title: 'Rose Project',
+      title: '107 Rose Project',
       summary: 'A high-quality residential setting offering stable care for complex needs.',
       detail: 'Inspectors praised Rose Project for excellent multi-disciplinary coordination and robust safety systems.',
-    },
-    {
-      id: 'lily-project',
-      title: 'Lily Project',
-      summary: 'A calm, care-led project that focuses on wellbeing and respectful support.',
-      detail: 'Lily Project is recognised for strong leadership, effective staff training, and responsive health planning.',
-    },
-    {
-      id: 'home-care',
-      title: 'Home Care',
-      summary: 'A purpose-designed home-based service with a focus on independent daily living skills.',
-      detail: 'Home Care is noted for its supportive environment and clear plans around choice, dignity and personal development.',
     },
   ];
 
@@ -68,7 +82,7 @@ const InspectionReportsPage = () => {
               <FileText className="w-16 h-16 mx-auto mb-6 text-[#52B788]" aria-hidden="true" />
               <h1 className="text-4xl md:text-5xl font-bold mb-6">Official Inspection Reports</h1>
               <p className="text-xl md:text-2xl leading-relaxed text-blue-100 mb-8">
-                Explore project-level report summaries and follow the live report sections for every service location.
+                Explore service-level report summaries and follow the live report sections for every location.
               </p>
               <div className="bg-[#4A90E2]/20 p-6 rounded-xl border border-[#4A90E2]/30 text-left">
                 <h3 className="text-xl font-semibold mb-3 text-[#52B788]">Registered services</h3>
@@ -114,6 +128,21 @@ const InspectionReportsPage = () => {
                     <div className="bg-white rounded-[1.75rem] p-6 border border-slate-200">
                       <h4 className="text-lg font-semibold text-[#2E5C8A] mb-3">Report detail</h4>
                       <p className="text-slate-700 leading-relaxed">{project.detail}</p>
+                      {project.links && (
+                        <div className="mt-4 flex flex-wrap gap-3">
+                          {project.links.map((link) => (
+                            <a
+                              key={link.href}
+                              href={link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center justify-center rounded-full bg-satash-blue-700 px-6 py-3 text-sm font-semibold text-white hover:bg-satash-blue-800 transition-colors"
+                            >
+                              {link.label}
+                            </a>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   </section>
                 ))}

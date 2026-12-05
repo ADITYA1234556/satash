@@ -16,7 +16,7 @@ const HomeCareProjectPage = () => {
   return (
     <>
       <Helmet>
-        <title>Home Care - Satash Community Care</title>
+        <title>Domiciliary Care - Satash Community Care</title>
         <meta
           name="description"
           content="Satash Community Care Home Care offers flexible support for adults with learning disabilities who want to live independently in their own homes."
@@ -30,7 +30,7 @@ const HomeCareProjectPage = () => {
               <ArrowLeft className="w-5 h-5" />
               Back to all projects
             </Link>
-            <h1 className="text-5xl md:text-6xl font-bold mb-4">Home Care</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">Domiciliary Care</h1>
             <p className="text-xl text-satash-blue-100">Flexible home care and outreach support for adults living independently.</p>
           </div>
         </section>
