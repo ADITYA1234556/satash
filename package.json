@@ -20,6 +20,10 @@
 	"devDependencies": {
 		"concurrently": "^9.1.2"
 	},
+	"overrides": {
+		"qs": "^6.16.2",
+		"flatted": "^3.5.0"
+	},
 	"workspaces": [
 		"apps/*"
 	]

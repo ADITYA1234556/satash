@@ -16,10 +16,10 @@ const RoseProjectPage = () => {
   return (
     <>
       <Helmet>
-        <title>Rose Project - Satash Community Care</title>
+        <title>107 Rose Project - Satash Community Care</title>
         <meta
           name="description"
-          content="The Rose Project provides a warm shared home environment for adults with learning disabilities, focusing on wellbeing, social activities and personalised support."
+          content="107 Rose Project provides a warm shared home environment for adults with learning disabilities, focusing on wellbeing, social activities and personalised support."
         />
       </Helmet>
 
@@ -30,7 +30,7 @@ const RoseProjectPage = () => {
               <ArrowLeft className="w-5 h-5" />
               Back to all projects
             </Link>
-            <h1 className="text-5xl md:text-6xl font-bold mb-4">Rose Project</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">107 Rose Project</h1>
             <p className="text-xl text-satash-blue-100">A welcoming residential service centred on stability, compassion and everyday choice.</p>
           </div>
         </section>
@@ -44,7 +44,7 @@ const RoseProjectPage = () => {
             >
               <img
                 src="https://images.unsplash.com/photo-1579053778004-3a4d3f0fae19?auto=format&fit=crop&w=800&q=80"
-                alt="Rose Project home"
+                alt="107 Rose Project home"
                 className="rounded-[2rem] w-full h-[500px] object-cover shadow-soft border border-slate-200"
               />
             </motion.div>
@@ -56,9 +56,9 @@ const RoseProjectPage = () => {
               className="space-y-6"
             >
               <div>
-                <h2 className="text-3xl font-bold text-satash-blue-900 mb-3">About the Rose Project</h2>
+                <h2 className="text-3xl font-bold text-satash-blue-900 mb-3">About 107 Rose Project</h2>
                 <p className="text-slate-600 leading-relaxed">
-                  The Rose Project is a homely shared care setting that supports adults with learning disabilities to build confidence, independence and meaningful routines.
+                  107 Rose Project is a homely shared care setting that supports adults with learning disabilities to build confidence, independence and meaningful routines.
                 </p>
               </div>
 
@@ -77,7 +77,7 @@ const RoseProjectPage = () => {
                   to="/contact"
                   className="inline-flex items-center justify-center rounded-full bg-satash-green-400 px-8 py-4 text-base font-semibold text-satash-blue-900 shadow-soft hover:bg-satash-green-300 transition-colors"
                 >
-                  Learn more about Rose
+                  Learn more about 107 Rose Project
                 </Link>
               </div>
             </motion.div>

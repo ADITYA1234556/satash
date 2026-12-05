@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { useToast } from '@/components/ui/use-toast';
+import { CONTACT_INFO } from '@/config/site.config.js';
 
 const ContactPage = () => {
   const { toast } = useToast();
@@ -238,10 +239,10 @@ const ContactPage = () => {
                     <div>
                       <h3 className="text-lg font-semibold text-gray-900 mb-1">Phone</h3>
                       <a
-                        href="tel:+442012345678"
+                        href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`}
                         className="text-satash-blue-600 hover:text-satash-blue-700 transition-colors"
                       >
-                        +44 08000257606
+                        {CONTACT_INFO.phone}
                       </a>
                     </div>
                   </div>

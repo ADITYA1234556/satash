@@ -16,8 +16,8 @@ import OrchidProjectPage from '@/pages/OrchidProjectPage.jsx';
 import JasmineBungalowPage from '@/pages/JasmineBungalowPage.jsx';
 import LotusProjectPage from '@/pages/LotusProjectPage.jsx';
 import RoseProjectPage from '@/pages/RoseProjectPage.jsx';
-import LilyProjectPage from '@/pages/LilyProjectPage.jsx';
 import HomeCareProjectPage from '@/pages/HomeCareProjectPage.jsx';
+import MollandsLaneProjectPage from '@/pages/MollandsLaneProjectPage.jsx';
 import { Toaster } from '@/components/ui/toaster';
 import { MainLayout } from '@/layouts/MainLayout.jsx';
 
@@ -40,7 +40,7 @@ function App() {
             <Route path="/projects/jasmine" element={<JasmineBungalowPage />} />
             <Route path="/projects/lotus" element={<LotusProjectPage />} />
             <Route path="/projects/rose" element={<RoseProjectPage />} />
-            <Route path="/projects/lily" element={<LilyProjectPage />} />
+            <Route path="/projects/mollands-lane" element={<MollandsLaneProjectPage />} />
             <Route path="/projects/homecare" element={<HomeCareProjectPage />} />
             <Route path="/reports" element={<InspectionReportsPage />} />
             <Route path="/standards" element={<StandardsPage />} />

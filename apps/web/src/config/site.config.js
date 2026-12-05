@@ -112,6 +112,25 @@ export const COMPLIANCE = {
   certifications: ['Ofsted Registered (SC462450)', 'DBS-Checked Staff', 'Safeguarding Trained Workforce'],
 };
 
+export const CQC_LINKS = {
+  domiciliaryCare: {
+    latestReport: 'https://api.cqc.org.uk/public/v1/reports/6073a968-0776-46cb-abb6-59ab5c28d1fc?20171116130000',
+    location: 'https://www.cqc.org.uk/location/1-643383866',
+  },
+  mollandsLane109111: {
+    location: 'https://www.cqc.org.uk/location/1-124780145',
+  },
+  orchid51: {
+    location: 'https://www.cqc.org.uk/location/1-1539887783',
+  },
+};
+
+export const OFSTED_LINKS = {
+  jasmine53: {
+    latestReport: 'https://files.ofsted.gov.uk/v1/file/50303437',
+  },
+};
+
 export const TARGET_AUDIENCE = [
   {
     group: 'Children & Young People',
@@ -134,7 +153,7 @@ export const TARGET_AUDIENCE = [
 
 export const CONTACT_INFO = {
   email: 'contact@satashcommunitycare.co.uk',
-  phone: '01708 851189',
+  phone: '0800 025 7606',
   emergency: '01708 851189',
   address: '53 Mollands Lane, South Ockendon, RM15 6DH',
 };
@@ -188,11 +207,11 @@ export const PROJECTS = [
   },
   {
     id: 'project-109-111',
-    name: '109-111 Project',
+    name: '109-111 Mollands Lane',
     location: 'South Ockendon, Essex',
     type: 'Residential Project',
     description: 'A combined project model offering coordinated support, accessible accommodation and continuity of care.',
-    link: '/projects/orchid',
+    link: '/projects/mollands-lane',
     image: 'https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=600&q=80',
   },
   {
